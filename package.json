@@ -1,0 +1,11 @@
+{
+    "name": "saucedemo-framework",
+    "version": "1.0.0",
+    "description": "Playwright test automation framework for saucedemo.com",
+    "scripts": {
+        "test": "playwright test"
+    },
+    "devDependencies": {
+        "@playwright/test": "^1.65.0"
+    }
+}
